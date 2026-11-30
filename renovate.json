@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>conor-ob/renovate-config"]
+  "extends": ["github>conor-ob/renovate-config"],
+  "packageRules": [
+    {
+      "description": "Repo exception: temporary, to test that a new major PR is assigned. Lets Renovate reopen the vitest v5 PR it merged in #40. Remove once that PR opens.",
+      "matchPackageNames": ["vitest"],
+      "recreateWhen": "always"
+    }
+  ]
 }
